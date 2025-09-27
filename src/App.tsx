@@ -1,0 +1,27 @@
+import Header from './components/Header';
+import Hero from './components/Hero';
+import Services from './components/Services';
+import Gallery from './components/Gallery';
+import Testimonials from './components/Testimonials';
+import Contact from './components/Contact';
+import WhatsAppButton from './components/WhatsAppButton';
+import Footer from './components/Footer';
+
+function App() {
+  return (
+    <div className="min-h-screen">
+      <Header />
+      <main>
+        <Hero />
+        <Services />
+        <Gallery />
+        <Testimonials />
+        <Contact />
+      </main>
+      <Footer />
+      <WhatsAppButton />
+    </div>
+  );
+}
+
+export default App;
